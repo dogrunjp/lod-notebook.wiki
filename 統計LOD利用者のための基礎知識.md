@@ -40,6 +40,12 @@ SPARQLに反映されます。統計LODのスキーマがどんな感じなの�
 [http://data.e-stat.go.jp/lod/sparql/query?query=]( http://data.e-stat.go.jp/lod/sparql/query?query=)
 
 
+## Pythonのツール
+
+[SPARQL Endpoint interface to Python](https://rdflib.github.io/sparqlwrapper/)
+PythonでSPARQLエンドポイントを利用したい人向けのSPARQLインターフェース。
+正式な名称が長いですが、幾分スッキリした[SPARQLWrapper](https://pypi.python.org/pypi/SPARQLWrapper)でpypiに登録されてます。
+
 ## Jupyter notebookについて
 
 - このレポジトリのSPARQLのサンプルはJupyterの[SPARQL kernel](https://github.com/paulovn/sparql-kernel)で実行しています。
