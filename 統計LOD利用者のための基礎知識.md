@@ -57,7 +57,7 @@ jupyter sparqlkernel install
 でkernelをインストールすることができます。
 
 - このレポジトリで公開されているnotebookは、Jupyterの環境が無い場合は、[nbviewer](http://nbviewer.jupyter.org)でレンダリングした結果をみることができます。
-プレビュー版の[統計LOD NOTEBOOKのnbviewerバージョンはこちら](http://nbviewer.jupyter.org/github/dogrunjp/hello_estat_lod/blob/master/index.ipynb)で見る事ができます。
+プレビュー版の[統計LOD NOTEBOOKのnbviewerバージョンはこちら](http://nbviewer.jupyter.org/github/dogrunjp/lod-notebook/blob/master/index.ipynb)で見る事ができます。
 
 - nbviewrはipynbファイルから都度HTMLをレンダリングする仕様ですが、10分間ほどはデータをキャッシュして持っているようです。強制的に表示をアップデートしたい場合はURLに
 ```
