@@ -39,6 +39,12 @@ SPARQLに反映されます。統計LODのスキーマがどんな感じなの�
 
 [http://data.e-stat.go.jp/lod/sparql/query?query=]( http://data.e-stat.go.jp/lod/sparql/query?query=)
 
+## 測度
+
+[統計LODサイトのRDFスキーマ＞測度](http://data.e-stat.go.jp/lodw/rdfschema/measure/)を見ると、
+一般的にイメージするような政府統計データのURIはだいたい見つけることができるような気がします。
+
+長いリストではないので、上から下まで眺めて見てみるとよいかも。
 
 ## Python
 
